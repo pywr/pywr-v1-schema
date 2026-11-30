@@ -18,7 +18,7 @@ thiserror = "2.0"
 pywr-v1-schema-macros = { path = "../pywr-v1-schema-macros", version = "0.26" }
 strum = "0.28"
 strum_macros = "0.28"
-jiff = { version = "0.2", features = ["serde"] }
+jiff = { version = "1.0", features = ["serde"] }
 schemars = { version = "1.2", features = ["jiff02"] }
 
 [dev-dependencies]
