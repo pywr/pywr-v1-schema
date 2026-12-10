@@ -359,7 +359,9 @@ fn type_to_ident(ty: &syn::Type) -> Option<PywrField> {
 }
 
 fn is_parameter_ident(ident: &syn::Ident) -> bool {
-    (ident == "ParameterValue") || (ident == "ParameterValues")
+    (ident == "ParameterValue")
+        || (ident == "ParameterValues")
+        || (ident == "OptionalParameterValues")
 }
 
 enum PathFieldType {
