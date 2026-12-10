@@ -3,6 +3,13 @@
 All notable changes to this project will be documented in this file.
 
 
+## [0.27.0] - 2026-12-10
+
+### 🐛 Bug Fixes
+
+- [**breaking**] Allow null values in split node factors. ([#313](https://github.com/pywr/pywr-v1-schema/pull/313))
+
+
 ## [0.22.1] - 2026-06-02
 
 ### ⚙️ Miscellaneous Tasks

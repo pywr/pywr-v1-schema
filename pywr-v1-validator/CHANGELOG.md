@@ -3,6 +3,13 @@
 All notable changes to this project will be documented in this file.
 
 
+## [0.27.0] - 2026-12-10
+
+### ⚙️ Miscellaneous Tasks
+
+- Update Cargo.lock dependencies
+
+
 ## [0.26.0] - 2026-11-06
 
 ### ⚙️ Miscellaneous Tasks
