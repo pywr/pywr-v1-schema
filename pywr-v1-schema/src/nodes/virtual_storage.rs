@@ -81,10 +81,6 @@ fn default_months() -> u8 {
     1
 }
 
-fn default_initial_months() -> u8 {
-    1
-}
-
 #[derive(serde::Deserialize, serde::Serialize, schemars::JsonSchema, Clone, PywrNode)]
 pub struct MonthlyVirtualStorageNode {
     #[serde(flatten)]
@@ -104,7 +100,7 @@ pub struct MonthlyVirtualStorageNode {
     pub initial_volume_pc: Option<f64>,
     #[serde(default = "default_months")]
     pub months: u8,
-    #[serde(default = "default_initial_months")]
+    #[serde(default)]
     pub initial_months: u8,
     #[serde(default)]
     pub reset_to_initial_volume: bool,
